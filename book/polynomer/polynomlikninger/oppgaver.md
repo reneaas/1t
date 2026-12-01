@@ -561,7 +561,7 @@ $$
 
 ---
 
-:::::::::::::::{exercise} Oppgave 3
+:::::::::::::::{exercise} Oppgave 4
 En tredjegradsfunksjon er gitt ved 
 
 $$
@@ -683,7 +683,7 @@ $$
 
 
 
-:::::::::::::::{exercise} Oppgave 4 
+:::::::::::::::{exercise} Oppgave 5 
 
 
 :::::::::::::{part} a
@@ -786,7 +786,7 @@ $$
 ---
 
 
-:::::::::::::::{exercise} Oppgave 5
+:::::::::::::::{exercise} Oppgave 6
 En likning er gitt ved
 
 $$
@@ -899,7 +899,7 @@ der vi har ekskludert $x = -1$ siden $f(-1) = 0$.
 
 
 
-:::::::::::::::{exercise} Oppgave 6
+:::::::::::::::{exercise} Oppgave 7
 Funksjonen $f$ er gitt ved 
 
 $$
@@ -976,7 +976,7 @@ $$
 ---
 
 
-:::::::::::::::{exercise} Oppgave 7
+:::::::::::::::{exercise} Oppgave 8
 Funksjonen $f$ er gitt ved
 
 $$
@@ -1063,7 +1063,7 @@ Graf B.
 
 
 
-:::::::::::::::{exercise} Oppgave 8
+:::::::::::::::{exercise} Oppgave 9
 Gitt likningen 
 
 $$
@@ -1144,7 +1144,7 @@ for at likningen skal bli en identitet.
 ---
 
 
-:::::::::::::::{exercise} Oppgave 9
+:::::::::::::::{exercise} Oppgave 10
 En funksjon $f$ er gitt ved
 
 $$
@@ -1201,7 +1201,7 @@ Graf B.
 
 
 
-:::::::::::::::{exercise} Oppgave 10
+:::::::::::::::{exercise} Oppgave 11
 Bestem én mulighet for $a$, $b$, $c$ og $d$ slik at likningen nedenfor blir en identitet.
 
 $$
