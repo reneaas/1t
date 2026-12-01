@@ -19,7 +19,7 @@ $$
 ---
 p: x^3 - 5x^2 - 9x + 45
 q: x - 5
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -48,7 +48,7 @@ $$
 ---
 p: x^3 - 2x^2 - 11x + 12
 q: x - 4
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -73,7 +73,7 @@ $$
 ---
 p: x^3 + 11x^2 + 38x + 40
 q: x + 5
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -101,7 +101,7 @@ $$
 ---
 p: x^3 + 3x^2 - 4x - 12
 q: x + 2
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -250,7 +250,7 @@ $$
 ---
 p: x^3 + x^2 - 9x - 9
 q: x + 3
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -277,7 +277,7 @@ $$
 ---
 p: x^3 - 4x^2 - 11x + 30
 q: x - 2
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -331,7 +331,7 @@ $$
 ---
 p: x^3 - 2x^2 - 5x + 6
 q: x - 1
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -357,7 +357,7 @@ $$
 
 :::::{answer-2}
 $$
-(x^3 - 5x^2 - 2x + 6) : (x + 1) = x^3 - 6x + 4 + \dfrac{2}{x + 1}
+(x^3 - 5x^2 - 2x + 6) : (x + 1) = x^2 - 6x + 4 + \dfrac{2}{x + 1}
 $$
 
 
@@ -460,17 +460,23 @@ width: 90%
 
 ---
 
-:::{margin} Tips: Oppgave 5
-Hint: Hvis det "mangler" noen ledd i dividenden, kan det være lurt å legge til en null på plassen til leddet som mangler. For eksempel 
 
-$$
-x^3 - x + 1 = x^3 + 0x^2 - x + 1
-$$
-:::
 
 :::::::::::::::{exercise-2} Oppgave 5
 
 Utfør polynomdivisjonene.
+
+
+:::{hint} Tips
+Hvis det "mangler" et ledd i telleren, for eksempel at du ikke kan se andregradsleddet, kan du alltids legge det til som følger:
+
+$$
+x^3 - x + 1 = x^3 + 0x^2 - x + 1
+$$
+
+Da får du en ryddig "trapp" når du utfører polynomdivisjonen.
+
+:::
 
 
 :::::::::::::{part} a
@@ -517,7 +523,7 @@ $$
 ---
 p: x^3 - 7x + 1
 q: x^2 - 3
-width: 60%
+width: 70%
 ---
 :::
 ::::
@@ -653,7 +659,7 @@ Vi utfører polynomdivisjon med $(x^2 - 4)$ for å finne førstegradspolynomet $
 ---
 p: 3x^3 + 2x^2 - 12x - 8
 q: x^2 - 4
-width: 60%
+width: 70%
 ---
 :::
 
@@ -997,7 +1003,7 @@ $$
 ---
 p: x^3 - 2x^2 - 5x + 8
 x: 2
-width: 60% 
+width: 70% 
 ---
 :::
 
@@ -1008,7 +1014,7 @@ Resten er lik $-2$ så $f(2) = -2$.
 ---
 p: x^3 - 2x^2 - 5x + 8
 x: 2
-width: 60% 
+width: 70% 
 tutor: 
 ---
 :::
@@ -1032,7 +1038,7 @@ $$
 ---
 p: x^3 - 2x + 1
 x: -3
-width: 60%
+width: 70%
 ---
 :::
 
@@ -1043,7 +1049,7 @@ Resten er lik $-20$, så $f(-3) = -20$.
 ---
 p: x^3 - 2x + 1
 x: -3
-width: 60%
+width: 70%
 tutor:
 ---
 :::
@@ -1066,7 +1072,7 @@ $$
 ---
 p: 2x^3 - 3x^2 - 5x + 6
 x: 1
-width: 60% 
+width: 70% 
 ---
 :::
 
@@ -1078,7 +1084,7 @@ Resten er lik $0$, så $f(1) = 0$.
 ---
 p: 2x^3 - 3x^2 - 5x + 6
 x: 1
-width: 60% 
+width: 70% 
 tutor:
 ---
 :::
