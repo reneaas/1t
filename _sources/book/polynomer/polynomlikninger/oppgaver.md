@@ -138,6 +138,31 @@ $$
 :::::::::::::
 
 
+:::::::::::::{part} d
+Tegn en skisse av grafen til $f$.
+
+
+:::::{answer}
+:::{plot}
+width: 60%
+function: x**3 + 4*x**2 + x - 6, f
+ticks: off
+point: (-3, 0)
+text: -3, 0, "$(-3, 0)$", top-left
+point: (-2, 0)
+text: -2, 0, "$(-2, 0)$", top-right
+point: (1, 0)
+text: 1, 0, "$(1, 0)$", bottom-right
+ymin: -8
+ymax: 5
+:::
+
+:::::
+
+
+:::::::::::::
+
+
 
 
 :::::::::::::::
@@ -239,7 +264,7 @@ x = -3 \or x = 2
 $$
 
 ::::{solution}
-Konstantleddet i tredjegradspolynomet er $-18$. Heltallene som kan løse likningene må dele $-18$ som gir oss kandidatene
+Konstantleddet i tredjegradspolynomet er $-18$. Heltallene som kan løse likningen må dele $-18$ som gir oss kandidatene
 
 $$
 x = \pm 1, \pm 2, \pm 3, \pm 6, \pm 9, \pm 18
@@ -1225,4 +1250,4 @@ $$
 
 
 
-:::::::::::::::
+::::::::::::::

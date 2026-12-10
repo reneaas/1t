@@ -576,7 +576,7 @@
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../rasjonale_funksjoner/oppgavesamling/oppgaver.html">25. Oppgavesamling</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">VI. Matematisk modellering</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">VII. Matematisk modellering</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../modellering/eksponentialfunksjoner/teori.html">26. Eksponentialfunksjoner</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../modellering/eksponentialfunksjoner/oppgaver.html">Oppgaver</a></li>
@@ -595,7 +595,7 @@
 </ul>
 </details></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">VII. Trigonometri</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">VIII. Trigonometri</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="../../trigonometri/bakgrunnsstoff/teori.html">30. Trekantgeometri</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../trigonometri/bakgrunnsstoff/oppgaver.html">Oppgaver</a></li>
@@ -878,13 +878,13 @@ document.write(`
 <p>For å løse likninger med CAS, skriver vi inn likningen først – deretter bruker vi én av to innebygde funksjoner:</p>
 <ol class="arabic simple">
 <li><p>Vi bruker <img src="../../../_static/munchboka/icons/ggb/mode_solve.svg" alt="GeoGebra mode_solve icon" class="inline-image" /> for å løse likningen 
-<span class="popup-wrapper" id="popup-role-9129c87b">
+<span class="popup-wrapper" id="popup-role-dccb65f2">
   <span class="popup-trigger">eksakt.</span>
   <span class="popup-bubble" style="display:none;">Eksakt løsning vil si at vi får et svar som er det nøyaktige svaret. Svaret kan blant annet inneholde kvadratrøtter eller brøker.</span>
 </span>
 </p></li>
 <li><p>Vi bruker <img src="../../../_static/munchboka/icons/ggb/mode_nsolve.svg" alt="GeoGebra mode_nsolve icon" class="inline-image" /> for å løse likningen 
-<span class="popup-wrapper" id="popup-role-59f178d4">
+<span class="popup-wrapper" id="popup-role-cd5b3baf">
   <span class="popup-trigger">numerisk.</span>
   <span class="popup-bubble" style="display:none;">Numerisk løsning vil så si at vi får et tall som svar som ikke nødvendigvis er det nøyaktige svaret, men et omtrentlig svar. Svaret er ofte et desimaltall.</span>
 </span>
@@ -910,9 +910,9 @@ document.write(`
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-eaa5434e" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-eaa5434e" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-eaa5434e" class="ggb-window"></div>
+<button id="button-ggb-cas-2b8d0377" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-2b8d0377" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-2b8d0377" class="ggb-window"></div>
 </div>
 
 <style>
@@ -963,12 +963,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-eaa5434e';
+    const storageKey = 'ggb-cas-state-ggb-cas-2b8d0377';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-eaa5434e").width(),
-            h = $("#ggb-cas-eaa5434e").height();
+      const w = $("#ggb-cas-2b8d0377").width(),
+            h = $("#ggb-cas-2b8d0377").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -1039,7 +1039,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-eaa5434e").dialog({
+    const $dlg = $("#dialog-ggb-cas-2b8d0377").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -1049,7 +1049,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-eaa5434e",
+            appName: "classic", id: "ggb-cas-2b8d0377",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -1061,7 +1061,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-eaa5434e");
+          }, true).inject("ggb-cas-2b8d0377");
         } else {
           applySize();
         }
@@ -1082,12 +1082,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-eaa5434e").empty();
+            $("#ggb-cas-2b8d0377").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-eaa5434e",
+              appName: "classic", id: "ggb-cas-2b8d0377",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -1097,7 +1097,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-eaa5434e");
+            }, true).inject("ggb-cas-2b8d0377");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -1149,7 +1149,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-eaa5434e')) {
+          if (!e.target.closest('#ggb-cas-2b8d0377')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -1177,7 +1177,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-eaa5434e');
+      const ggbContainer = document.getElementById('ggb-cas-2b8d0377');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -1223,10 +1223,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-eaa5434e").button()
+    $("#button-ggb-cas-2b8d0377").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-eaa5434e").dialog("open");
+        $("#dialog-ggb-cas-2b8d0377").dialog("open");
       });
   });
 })();
@@ -1278,9 +1278,9 @@ x = 3
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-c9195b4a" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-c9195b4a" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-c9195b4a" class="ggb-window"></div>
+<button id="button-ggb-cas-7862985e" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-7862985e" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-7862985e" class="ggb-window"></div>
 </div>
 
 <style>
@@ -1331,12 +1331,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-c9195b4a';
+    const storageKey = 'ggb-cas-state-ggb-cas-7862985e';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-c9195b4a").width(),
-            h = $("#ggb-cas-c9195b4a").height();
+      const w = $("#ggb-cas-7862985e").width(),
+            h = $("#ggb-cas-7862985e").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -1407,7 +1407,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-c9195b4a").dialog({
+    const $dlg = $("#dialog-ggb-cas-7862985e").dialog({
       autoOpen: false,
       width: 390, height: 580,
       resizable: true, draggable: true,
@@ -1417,7 +1417,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-c9195b4a",
+            appName: "classic", id: "ggb-cas-7862985e",
             width: 350, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -1429,7 +1429,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-c9195b4a");
+          }, true).inject("ggb-cas-7862985e");
         } else {
           applySize();
         }
@@ -1450,12 +1450,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-c9195b4a").empty();
+            $("#ggb-cas-7862985e").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-c9195b4a",
+              appName: "classic", id: "ggb-cas-7862985e",
               width: 350, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -1465,7 +1465,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-c9195b4a");
+            }, true).inject("ggb-cas-7862985e");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -1517,7 +1517,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-c9195b4a')) {
+          if (!e.target.closest('#ggb-cas-7862985e')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -1545,7 +1545,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-c9195b4a');
+      const ggbContainer = document.getElementById('ggb-cas-7862985e');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -1591,10 +1591,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-c9195b4a").button()
+    $("#button-ggb-cas-7862985e").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-c9195b4a").dialog("open");
+        $("#dialog-ggb-cas-7862985e").dialog("open");
       });
   });
 })();
@@ -1714,7 +1714,7 @@ x^2 - 3x + 1 = 0
 </div>
 </div>
 
-<div id="ggb-cas-9184341f" style="width: 600px; height: 300px;" class="ggb-window"></div>
+<div id="ggb-cas-8d1a3463" style="width: 600px; height: 300px;" class="ggb-window"></div>
 <script>
 document.addEventListener("DOMContentLoaded", function() {
     var options = {
@@ -1733,13 +1733,13 @@ document.addEventListener("DOMContentLoaded", function() {
         rounding: 2,
         showKeyboardOnFocus: false,
         preventFocus: true,
-        id: 'ggb-cas-9184341f',
+        id: 'ggb-cas-8d1a3463',
         material_id: 'wmageskb',
         '': '',
     };
 
     var applet = new GGBApplet(options, true);
-    applet.inject('ggb-cas-9184341f');
+    applet.inject('ggb-cas-8d1a3463');
 });
 </script>
         </div>
@@ -1755,9 +1755,9 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-e460fa35" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-e460fa35" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-e460fa35" class="ggb-window"></div>
+<button id="button-ggb-cas-bf4af441" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-bf4af441" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-bf4af441" class="ggb-window"></div>
 </div>
 
 <style>
@@ -1808,12 +1808,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-e460fa35';
+    const storageKey = 'ggb-cas-state-ggb-cas-bf4af441';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-e460fa35").width(),
-            h = $("#ggb-cas-e460fa35").height();
+      const w = $("#ggb-cas-bf4af441").width(),
+            h = $("#ggb-cas-bf4af441").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -1884,7 +1884,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-e460fa35").dialog({
+    const $dlg = $("#dialog-ggb-cas-bf4af441").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -1894,7 +1894,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-e460fa35",
+            appName: "classic", id: "ggb-cas-bf4af441",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -1906,7 +1906,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-e460fa35");
+          }, true).inject("ggb-cas-bf4af441");
         } else {
           applySize();
         }
@@ -1927,12 +1927,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-e460fa35").empty();
+            $("#ggb-cas-bf4af441").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-e460fa35",
+              appName: "classic", id: "ggb-cas-bf4af441",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -1942,7 +1942,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-e460fa35");
+            }, true).inject("ggb-cas-bf4af441");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -1994,7 +1994,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-e460fa35')) {
+          if (!e.target.closest('#ggb-cas-bf4af441')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -2022,7 +2022,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-e460fa35');
+      const ggbContainer = document.getElementById('ggb-cas-bf4af441');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -2068,10 +2068,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-e460fa35").button()
+    $("#button-ggb-cas-bf4af441").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-e460fa35").dialog("open");
+        $("#dialog-ggb-cas-bf4af441").dialog("open");
       });
   });
 })();
@@ -2154,9 +2154,9 @@ x^3 - 4x^2 + 3x + 2 = -x + 3
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-381f0869" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-381f0869" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-381f0869" class="ggb-window"></div>
+<button id="button-ggb-cas-51bbdfa7" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-51bbdfa7" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-51bbdfa7" class="ggb-window"></div>
 </div>
 
 <style>
@@ -2207,12 +2207,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-381f0869';
+    const storageKey = 'ggb-cas-state-ggb-cas-51bbdfa7';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-381f0869").width(),
-            h = $("#ggb-cas-381f0869").height();
+      const w = $("#ggb-cas-51bbdfa7").width(),
+            h = $("#ggb-cas-51bbdfa7").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -2283,7 +2283,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-381f0869").dialog({
+    const $dlg = $("#dialog-ggb-cas-51bbdfa7").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -2293,7 +2293,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-381f0869",
+            appName: "classic", id: "ggb-cas-51bbdfa7",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -2305,7 +2305,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-381f0869");
+          }, true).inject("ggb-cas-51bbdfa7");
         } else {
           applySize();
         }
@@ -2326,12 +2326,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-381f0869").empty();
+            $("#ggb-cas-51bbdfa7").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-381f0869",
+              appName: "classic", id: "ggb-cas-51bbdfa7",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -2341,7 +2341,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-381f0869");
+            }, true).inject("ggb-cas-51bbdfa7");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -2393,7 +2393,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-381f0869')) {
+          if (!e.target.closest('#ggb-cas-51bbdfa7')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -2421,7 +2421,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-381f0869');
+      const ggbContainer = document.getElementById('ggb-cas-51bbdfa7');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -2467,10 +2467,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-381f0869").button()
+    $("#button-ggb-cas-51bbdfa7").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-381f0869").dialog("open");
+        $("#dialog-ggb-cas-51bbdfa7").dialog("open");
       });
   });
 })();
@@ -2503,9 +2503,9 @@ b</label><div class="sd-tab-content docutils" id="sd-tab-item-11-content">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-1def30eb" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-1def30eb" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-1def30eb" class="ggb-window"></div>
+<button id="button-ggb-cas-b0fbd3ca" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-b0fbd3ca" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-b0fbd3ca" class="ggb-window"></div>
 </div>
 
 <style>
@@ -2556,12 +2556,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-1def30eb';
+    const storageKey = 'ggb-cas-state-ggb-cas-b0fbd3ca';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-1def30eb").width(),
-            h = $("#ggb-cas-1def30eb").height();
+      const w = $("#ggb-cas-b0fbd3ca").width(),
+            h = $("#ggb-cas-b0fbd3ca").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -2632,7 +2632,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-1def30eb").dialog({
+    const $dlg = $("#dialog-ggb-cas-b0fbd3ca").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -2642,7 +2642,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-1def30eb",
+            appName: "classic", id: "ggb-cas-b0fbd3ca",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -2654,7 +2654,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-1def30eb");
+          }, true).inject("ggb-cas-b0fbd3ca");
         } else {
           applySize();
         }
@@ -2675,12 +2675,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-1def30eb").empty();
+            $("#ggb-cas-b0fbd3ca").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-1def30eb",
+              appName: "classic", id: "ggb-cas-b0fbd3ca",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -2690,7 +2690,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-1def30eb");
+            }, true).inject("ggb-cas-b0fbd3ca");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -2742,7 +2742,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-1def30eb')) {
+          if (!e.target.closest('#ggb-cas-b0fbd3ca')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -2770,7 +2770,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-1def30eb');
+      const ggbContainer = document.getElementById('ggb-cas-b0fbd3ca');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -2816,10 +2816,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-1def30eb").button()
+    $("#button-ggb-cas-b0fbd3ca").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-1def30eb").dialog("open");
+        $("#dialog-ggb-cas-b0fbd3ca").dialog("open");
       });
   });
 })();
@@ -2923,9 +2923,9 @@ d</label><div class="sd-tab-content docutils" id="sd-tab-item-15-content">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-1f5e1957" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-1f5e1957" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-1f5e1957" class="ggb-window"></div>
+<button id="button-ggb-cas-c584aa9b" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-c584aa9b" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-c584aa9b" class="ggb-window"></div>
 </div>
 
 <style>
@@ -2976,12 +2976,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-1f5e1957';
+    const storageKey = 'ggb-cas-state-ggb-cas-c584aa9b';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-1f5e1957").width(),
-            h = $("#ggb-cas-1f5e1957").height();
+      const w = $("#ggb-cas-c584aa9b").width(),
+            h = $("#ggb-cas-c584aa9b").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -3052,7 +3052,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-1f5e1957").dialog({
+    const $dlg = $("#dialog-ggb-cas-c584aa9b").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -3062,7 +3062,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-1f5e1957",
+            appName: "classic", id: "ggb-cas-c584aa9b",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -3074,7 +3074,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-1f5e1957");
+          }, true).inject("ggb-cas-c584aa9b");
         } else {
           applySize();
         }
@@ -3095,12 +3095,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-1f5e1957").empty();
+            $("#ggb-cas-c584aa9b").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-1f5e1957",
+              appName: "classic", id: "ggb-cas-c584aa9b",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -3110,7 +3110,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-1f5e1957");
+            }, true).inject("ggb-cas-c584aa9b");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -3162,7 +3162,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-1f5e1957')) {
+          if (!e.target.closest('#ggb-cas-c584aa9b')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -3190,7 +3190,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-1f5e1957');
+      const ggbContainer = document.getElementById('ggb-cas-c584aa9b');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -3236,10 +3236,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-1f5e1957").button()
+    $("#button-ggb-cas-c584aa9b").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-1f5e1957").dialog("open");
+        $("#dialog-ggb-cas-c584aa9b").dialog("open");
       });
   });
 })();
@@ -3272,9 +3272,9 @@ b</label><div class="sd-tab-content docutils" id="sd-tab-item-17-content">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-ec679dab" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-ec679dab" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-ec679dab" class="ggb-window"></div>
+<button id="button-ggb-cas-bb4d3cac" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-bb4d3cac" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-bb4d3cac" class="ggb-window"></div>
 </div>
 
 <style>
@@ -3325,12 +3325,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-ec679dab';
+    const storageKey = 'ggb-cas-state-ggb-cas-bb4d3cac';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-ec679dab").width(),
-            h = $("#ggb-cas-ec679dab").height();
+      const w = $("#ggb-cas-bb4d3cac").width(),
+            h = $("#ggb-cas-bb4d3cac").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -3401,7 +3401,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-ec679dab").dialog({
+    const $dlg = $("#dialog-ggb-cas-bb4d3cac").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -3411,7 +3411,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-ec679dab",
+            appName: "classic", id: "ggb-cas-bb4d3cac",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -3423,7 +3423,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-ec679dab");
+          }, true).inject("ggb-cas-bb4d3cac");
         } else {
           applySize();
         }
@@ -3444,12 +3444,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-ec679dab").empty();
+            $("#ggb-cas-bb4d3cac").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-ec679dab",
+              appName: "classic", id: "ggb-cas-bb4d3cac",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -3459,7 +3459,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-ec679dab");
+            }, true).inject("ggb-cas-bb4d3cac");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -3511,7 +3511,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-ec679dab')) {
+          if (!e.target.closest('#ggb-cas-bb4d3cac')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -3539,7 +3539,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-ec679dab');
+      const ggbContainer = document.getElementById('ggb-cas-bb4d3cac');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -3585,10 +3585,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-ec679dab").button()
+    $("#button-ggb-cas-bb4d3cac").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-ec679dab").dialog("open");
+        $("#dialog-ggb-cas-bb4d3cac").dialog("open");
       });
   });
 })();
@@ -3654,9 +3654,9 @@ d</label><div class="sd-tab-content docutils" id="sd-tab-item-21-content">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-fd3f9c02" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-fd3f9c02" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-fd3f9c02" class="ggb-window"></div>
+<button id="button-ggb-cas-fcd617be" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-fcd617be" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-fcd617be" class="ggb-window"></div>
 </div>
 
 <style>
@@ -3707,12 +3707,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-fd3f9c02';
+    const storageKey = 'ggb-cas-state-ggb-cas-fcd617be';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-fd3f9c02").width(),
-            h = $("#ggb-cas-fd3f9c02").height();
+      const w = $("#ggb-cas-fcd617be").width(),
+            h = $("#ggb-cas-fcd617be").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -3783,7 +3783,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-fd3f9c02").dialog({
+    const $dlg = $("#dialog-ggb-cas-fcd617be").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -3793,7 +3793,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-fd3f9c02",
+            appName: "classic", id: "ggb-cas-fcd617be",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -3805,7 +3805,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-fd3f9c02");
+          }, true).inject("ggb-cas-fcd617be");
         } else {
           applySize();
         }
@@ -3826,12 +3826,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-fd3f9c02").empty();
+            $("#ggb-cas-fcd617be").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-fd3f9c02",
+              appName: "classic", id: "ggb-cas-fcd617be",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -3841,7 +3841,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-fd3f9c02");
+            }, true).inject("ggb-cas-fcd617be");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -3893,7 +3893,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-fd3f9c02')) {
+          if (!e.target.closest('#ggb-cas-fcd617be')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -3921,7 +3921,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-fd3f9c02');
+      const ggbContainer = document.getElementById('ggb-cas-fcd617be');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -3967,10 +3967,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-fd3f9c02").button()
+    $("#button-ggb-cas-fcd617be").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-fd3f9c02").dialog("open");
+        $("#dialog-ggb-cas-fcd617be").dialog("open");
       });
   });
 })();
@@ -4061,9 +4061,9 @@ x = 15 \and y = 40
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<button id="button-ggb-cas-1ac809fb" class="ggb-cas-button">Åpne CAS‑vindu</button>
-<div id="dialog-ggb-cas-1ac809fb" title="CAS‑vindu" style="display:none;">
-    <div id="ggb-cas-1ac809fb" class="ggb-window"></div>
+<button id="button-ggb-cas-25b8c23c" class="ggb-cas-button">Åpne CAS‑vindu</button>
+<div id="dialog-ggb-cas-25b8c23c" title="CAS‑vindu" style="display:none;">
+    <div id="ggb-cas-25b8c23c" class="ggb-window"></div>
 </div>
 
 <style>
@@ -4114,12 +4114,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
 (function() {
   $(function() {
     let ggbReady = false;
-    const storageKey = 'ggb-cas-state-ggb-cas-1ac809fb';
+    const storageKey = 'ggb-cas-state-ggb-cas-25b8c23c';
 
     function applySize() {
       if (!ggbReady) return;
-      const w = $("#ggb-cas-1ac809fb").width(),
-            h = $("#ggb-cas-1ac809fb").height();
+      const w = $("#ggb-cas-25b8c23c").width(),
+            h = $("#ggb-cas-25b8c23c").height();
       window.ggbApplet.setSize(Math.round(w), Math.round(h));
     }
 
@@ -4190,7 +4190,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       }
     }
 
-    const $dlg = $("#dialog-ggb-cas-1ac809fb").dialog({
+    const $dlg = $("#dialog-ggb-cas-25b8c23c").dialog({
       autoOpen: false,
       width: 440, height: 580,
       resizable: true, draggable: true,
@@ -4200,7 +4200,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
       open: function() {
         if (!ggbReady) {
           new GGBApplet({
-            appName: "classic", id: "ggb-cas-1ac809fb",
+            appName: "classic", id: "ggb-cas-25b8c23c",
             width: 400, height: 500,
             perspective: "C", language: "nb",
             showToolBar: true, showAlgebraInput: false,
@@ -4212,7 +4212,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
               // Restore state after a short delay to ensure GeoGebra is fully initialized
               setTimeout(restoreState, 100);
             }
-          }, true).inject("ggb-cas-1ac809fb");
+          }, true).inject("ggb-cas-25b8c23c");
         } else {
           applySize();
         }
@@ -4233,12 +4233,12 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
           localStorage.removeItem(storageKey + '-timestamp');
           if (ggbReady && window.ggbApplet) {
             // Clear the container
-            $("#ggb-cas-1ac809fb").empty();
+            $("#ggb-cas-25b8c23c").empty();
             // Reset the flag
             ggbReady = false;
             // Recreate the applet from scratch
             new GGBApplet({
-              appName: "classic", id: "ggb-cas-1ac809fb",
+              appName: "classic", id: "ggb-cas-25b8c23c",
               width: 400, height: 500,
               perspective: "C", language: "nb",
               showToolBar: true, showAlgebraInput: false,
@@ -4248,7 +4248,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
                 ggbReady = true; 
                 applySize();
               }
-            }, true).inject("ggb-cas-1ac809fb");
+            }, true).inject("ggb-cas-25b8c23c");
           }
         } catch (e) {
           console.error('Failed to reset:', e);
@@ -4300,7 +4300,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
             target = target.parentElement;
           }
           // Prevent page scroll but don't stop the event from reaching GeoGebra
-          if (!e.target.closest('#ggb-cas-1ac809fb')) {
+          if (!e.target.closest('#ggb-cas-25b8c23c')) {
             e.preventDefault();
             e.stopPropagation();
           }
@@ -4328,7 +4328,7 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     
     // Monitor GeoGebra applet focus/interaction to control scroll lock
     function bindScrollLock() {
-      const ggbContainer = document.getElementById('ggb-cas-1ac809fb');
+      const ggbContainer = document.getElementById('ggb-cas-25b8c23c');
       if (!ggbContainer) {
         setTimeout(bindScrollLock, 300);
         return;
@@ -4374,10 +4374,10 @@ html[data-theme="dark"] .ggb-reset-btn:hover {
     // Cleanup on dialog close
     $dlg.on('dialogclose', unlockScroll);
 
-    $("#button-ggb-cas-1ac809fb").button()
+    $("#button-ggb-cas-25b8c23c").button()
       .on("click touchend pointerup", e => {
         e.preventDefault();
-        $("#dialog-ggb-cas-1ac809fb").dialog("open");
+        $("#dialog-ggb-cas-25b8c23c").dialog("open");
       });
   });
 })();
