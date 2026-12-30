@@ -2,10 +2,8 @@
 
 :::{goals} Vis læringsmål
 * Kunne regne ut gjennomsnittlig vekstfart
-* Kunne beregne momentan vekstfart med den deriverte
 * Kunne forklare sammenhengen mellom den deriverte og stigningstallet til tangenter
-* Kunne finne den deriverte $f'$ til en polynomfunksjon $f$ og redegjøre for sammenhengen mellom grafen til $f$ og grafen til $f'$
-* Kunne finne stasjonære punkter og bestemme om de er toppunkter, bunnpunkter eller terrassepunkter.
+* Redegjøre for sammenhengen mellom grafen til $f$ og grafen til $f'$
 :::
 
 
@@ -110,13 +108,13 @@ text: a, f(a), "$(a, f(a))$", top-left
 lw: 3.5
 :::
 
-Vi kunne tenkt oss en måte å si hva stigningen er *akkurat* i et bestemt punkt på grafen. Det gir jo mening å lure på hvor bratt en hoppbakke i et bestemt punkt i hoppbakken. 
+Vi kunne tenkt oss en måte å si hva stigningen er *akkurat* i et bestemt punkt på grafen. En slags måte å si hvor bratt grafen er akkurat i et punkt. 
 
 For å definere denne stigningen i et bestemt punkt $(a, f(a))$ på grafen til en funksjon $f$, så tenker vi oss at vi tegner en linje gjennom punktet som så vidt berører grafen i dette punktet, men ikke i noe annet punkt i nabolaget til punktet, som vist i figuren til høyre.
 
 
 
-Linja kaller vi for en **tangent**. Stigningstallet til tangenten kaller vi for den **momentane vekstfarten** til grafen til $f$ i punktet. Vi skriver dette stigningstallet som $f'(a)$. 
+Linja kaller vi for en **tangent**. Stigningstallet til tangenten kaller vi for den **momentane vekstfarten** til grafen til $f$ i punktet. Vi bruker en helt bestemt skrivemåte for dette stigningstallet, nemlig $f'(a)$. 
 
 
 
@@ -158,7 +156,7 @@ $$
 
 
 
-Selv om vi vet i prinsippet hva momentan vekstfart skal være, så er det foreløpig ganske uklart hvordan vi kan beregne den i praksis. For nå skal vi begrense oss til å fokusere på tolkning og grafiske sammenhenger mellom funksjonen $f$ og dens deriverte. 
+Selv om vi vet i prinsippet hva momentan vekstfart skal være, så er det foreløpig ganske uklart hvordan vi kan beregne den i praksis. For nå skal vi begrense oss til å fokusere på tolkning og grafiske sammenhenger mellom funksjonen $f$ og dens deriverte $f'$.
 
 
 
@@ -213,7 +211,7 @@ annotate: (2, f(3) + 20), (3, f(3)), "$f'(x) = 0$", -0.2
 
 
 
-Dersom vi kontinuerlig varierer punkter på grafen til $f$ vi tegner inn tangenter til, så vil vi få tangenter som har forskjellige stigningstall. Da kan vi får en helt egen graf for $f'$ som viser stigningstallene til tangentene som $y$-verdi for hver $x$-verdi vi tegner inn tangenten på grafen til $f$. 
+Dersom vi kontinuerlig varierer punkter på grafen til $f$ vi tegner inn tangenter til, så vil vi få tangenter som har forskjellige stigningstall. Da kan vi får en helt egen graf for $f'$ som viser stigningstallene til tangentene som $y$-verdi for hver $x$-verdi vi tegner inn tangenten på grafen til $f$. Vi kaller grafen til $f'$ for $f$-**derivert**. 
 
 
 

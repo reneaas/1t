@@ -281,7 +281,7 @@ så er egenskapene bestemt som følger:
 labels: Egenskap, Bestemmes av
 Nullpunkter, Nullpunktene til telleren. Løs $P(x) = 0$.
 Vertikale asymptoter, Nullpunktene til nevneren. Løs $Q(x) = 0$.
-Horisontale asymptoter, Ledende koeffisient i P(x) delt på ledende koeffisient i Q(x) dersom tellergrad og nevnergrad er like.
+Horisontale asymptoter, Ledende koeffisient i $P(x)$ delt på ledende koeffisient i $Q(x)$ dersom tellergrad og nevnergrad er like.
 :::
 
 
