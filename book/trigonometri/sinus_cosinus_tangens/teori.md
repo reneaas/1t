@@ -115,8 +115,8 @@ En trekant $\triangle ABC$ er vist til høyre.
 
 
 :::::::::::::{part} b
-* Hvilken sidelengde er motstående katet til vinkel $A$?
-* Hvilken sidelengde er hosliggende katet til vinkel $A$?
+* Hvilken sidelengde er motstående katet til vinkel $C$?
+* Hvilken sidelengde er hosliggende katet til vinkel $C$?
 
 ::::{answer}
 * $AB$ er motstående katet til vinkel $C$.
